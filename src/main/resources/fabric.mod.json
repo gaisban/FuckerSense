@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "fuckersense",
+  "version": "${version}",
+  "name": "FuckerSense",
+  "description": "NeverLose x Fatality inspired Minecraft client for Fabric 1.21.4",
+  "authors": ["FuckerDev"],
+  "contact": {
+    "homepage": "https://github.com/fuckersense",
+    "sources": "https://github.com/fuckersense/fuckersense"
+  },
+  "license": "MIT",
+  "icon": "assets/fuckersense/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fucker.fuckersense.FuckerSense"
+    ]
+  },
+  "mixins": [
+    "fuckersense.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

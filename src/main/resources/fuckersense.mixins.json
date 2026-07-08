@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.fucker.fuckersense.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "InGameHudMixin",
+    "KeyboardMixin",
+    "MouseMixin",
+    "ClientPlayerEntityMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "GameRendererMixin",
+    "LivingEntityMixin",
+    "ClientConnectionMixin",
+    "EntityMixin",
+    "PlayerEntityMixin",
+    "BlockOutlineMixin",
+    "WorldRendererMixin",
+    "ChatHudMixin",
+    "ClientPlayerInteractionManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
